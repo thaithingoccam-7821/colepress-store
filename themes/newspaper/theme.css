@@ -1,0 +1,11 @@
+:root {
+  --cp-text: #292524; --cp-muted: #78716c; --cp-accent: #8b4513;
+  --cp-bg: #f5f0e6; --cp-surface: #ede6d6; --cp-border: #d6cfc0;
+}
+body { font-family: Georgia, 'Times New Roman', serif; }
+.site-title { font-family: Georgia, serif; font-weight: 900; letter-spacing: -0.5px; }
+article.post-single h1, .post-list h2 { font-family: Georgia, serif; }
+.post-list article { border-bottom: 2px solid var(--cp-border); }
+.term-link { background: #ede6d6; color: var(--cp-accent); border: 1px solid var(--cp-border); border-radius: 2px; }
+.term-link.tag { background: #e8f0e0; color: #4d7c0f; }
+.cp-button { border-radius: 2px; }

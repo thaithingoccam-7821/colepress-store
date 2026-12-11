@@ -1,0 +1,12 @@
+:root {
+  --cp-text: #4c1d2f; --cp-muted: #9f6b7d; --cp-accent: #e11d48;
+  --cp-bg: #fff7f8; --cp-surface: #ffe4e9; --cp-border: #fecdd5;
+}
+.site-header { border-bottom: none; }
+.site-title { color: var(--cp-accent); }
+.post-list article { border-bottom-color: var(--cp-border); }
+.term-link { background: #ffe4e9; color: var(--cp-accent); }
+.term-link.tag { background: #fdf2f8; color: #be185d; }
+.post-content blockquote { border-left-color: #fb7185; background: #fff1f2; border-radius: 0 8px 8px 0; }
+.cp-button { border-radius: 999px; }
+.comment-form button { border-radius: 999px; }

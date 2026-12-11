@@ -1,0 +1,14 @@
+:root {
+  --cp-text: #e2e8f0; --cp-muted: #94a3b8; --cp-accent: #38bdf8;
+  --cp-bg: #0f172a; --cp-surface: #1e293b; --cp-border: #334155;
+}
+.site-header { border-bottom-color: var(--cp-border); }
+.post-list h2 a:hover { color: #7dd3fc; }
+.term-link { background: #1e3a5f; color: #7dd3fc; }
+.term-link.tag { background: #14532d33; color: #4ade80; }
+.post-content pre { background: #1e293b; border: 1px solid var(--cp-border); }
+.comment-flash { background: #14532d33; border-color: #166534; }
+.comment-flash.error { background: #7f1d1d33; border-color: #991b1b; }
+.comment-form input[type="text"], .comment-form input[type="email"], .comment-form textarea {
+  background: #1e293b; color: var(--cp-text); border-color: var(--cp-border);
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "description": "Dark mode tối giản, dịu mắt cho blog công nghệ",
+      "author": "ColePress",
+      "version": "1.0.0",
+      "colors": ["#0f172a", "#38bdf8"]
+    },
+    {
+      "id": "newspaper",
+      "name": "Newspaper",
+      "description": "Phong cách báo giấy cổ điển, serif ấm áp",
+      "author": "ColePress",
+      "version": "1.0.0",
+      "colors": ["#f5f0e6", "#8b4513"]
+    },
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "description": "Hồng pastel nhẹ nhàng, phù hợp blog cá nhân",
+      "author": "ColePress",
+      "version": "1.0.0",
+      "colors": ["#fff1f2", "#e11d48"]
+    }
+  ]
+}
